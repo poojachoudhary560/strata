@@ -1,0 +1,39 @@
+@use '../../../styles/variables' as *;
+
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-1;
+  flex-shrink: 0;
+}
+
+.iconBox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: $radius-xs;
+}
+
+.story {
+  background-color: $color-type-story;
+}
+
+.task {
+  background-color: $color-type-task;
+}
+
+.bug {
+  background-color: $color-type-bug;
+}
+
+.subtask {
+  background-color: $color-type-subtask;
+}
+
+.label {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-secondary;
+}

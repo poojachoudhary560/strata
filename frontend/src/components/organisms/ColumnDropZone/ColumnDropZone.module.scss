@@ -1,0 +1,47 @@
+@use '../../../styles/variables' as *;
+
+.column {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 300px;
+  min-width: 300px;
+  min-height: 460px;
+  max-height: calc(100vh - 230px);
+  background-color: $color-bg-column;
+  border: 1px solid transparent;
+  border-radius: $radius-lg;
+  transition: border-color 0.15s ease;
+
+  @media (max-width: $bp-mobile-max) {
+    flex: 0 0 85vw;
+    min-width: 85vw;
+    scroll-snap-align: center;
+    max-height: none;
+    min-height: 360px;
+  }
+}
+
+.overWip {
+  border-color: $color-danger-border;
+}
+
+.cardList {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+  padding: $space-2 $space-2 $space-3;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $space-6 $space-3;
+  font-size: $font-size-sm;
+  color: $color-text-muted;
+  border: 1px dashed $color-border-default;
+  border-radius: $radius-md;
+  text-align: center;
+}

@@ -1,0 +1,74 @@
+@use '../../../styles/variables' as *;
+
+.wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+}
+
+.icon {
+  position: absolute;
+  left: $space-2;
+  display: inline-flex;
+  align-items: center;
+  color: $color-text-muted;
+  pointer-events: none;
+}
+
+.input {
+  width: 100%;
+  height: 32px;
+  padding: 0 $space-3;
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  background-color: $color-bg-input;
+  border: 1.5px solid $color-border-default;
+  border-radius: $radius-sm;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &::placeholder {
+    color: $color-text-muted;
+  }
+
+  &:hover:not(:focus) {
+    background-color: $color-bg-input-hover;
+  }
+
+  &:focus {
+    outline: none;
+    background-color: $color-bg-surface;
+    border-color: $color-border-focus;
+    box-shadow: 0 0 0 1px $color-border-focus;
+  }
+}
+
+.withIcon {
+  padding-left: 30px;
+}
+
+.withClear {
+  padding-right: 28px;
+}
+
+.clearBtn {
+  position: absolute;
+  right: $space-1;
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: $radius-pill;
+  background: transparent;
+  color: $color-text-muted;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $color-neutral-bg;
+    color: $color-text-primary;
+  }
+}

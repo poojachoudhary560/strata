@@ -1,0 +1,119 @@
+@use '../../styles/variables' as *;
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: $color-bg-app;
+}
+
+.topNav {
+  position: sticky;
+  top: 0;
+  z-index: $z-nav;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-4;
+  height: 56px;
+  padding: 0 $space-6;
+  background-color: $color-bg-nav;
+  border-bottom: 1px solid $color-border-default;
+
+  @media (max-width: $bp-mobile-max) {
+    padding: 0 $space-3;
+    height: auto;
+    min-height: 56px;
+    flex-wrap: wrap;
+    padding-top: $space-2;
+    padding-bottom: $space-2;
+  }
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+}
+
+.logoMark {
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: $radius-md;
+  background: linear-gradient(135deg, $color-brand-primary, #2684ff);
+  color: $color-text-inverse;
+  font-weight: $font-weight-bold;
+  font-size: $font-size-md;
+}
+
+.brandText {
+  display: flex;
+  align-items: baseline;
+  gap: $space-2;
+}
+
+.brandName {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  letter-spacing: -0.01em;
+}
+
+.projectKey {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-muted;
+}
+
+.switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-1;
+  padding: 3px;
+  background-color: $color-bg-column;
+  border-radius: $radius-md;
+  border: 1px solid $color-border-default;
+}
+
+.tabBtn {
+  height: 30px;
+  padding: 0 $space-3;
+  border: none;
+  border-radius: $radius-sm;
+  background: transparent;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover:not(.activeTab) {
+    color: $color-text-primary;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-border-focus;
+    outline-offset: 1px;
+  }
+}
+
+.activeTab {
+  background-color: $color-bg-surface;
+  color: $color-brand-text;
+  box-shadow: 0 1px 2px rgba(9, 30, 66, 0.14);
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: $space-5 $space-6 0;
+
+  @media (max-width: $bp-mobile-max) {
+    padding: $space-3 $space-3 0;
+  }
+}

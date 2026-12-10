@@ -1,0 +1,25 @@
+@use '../../../styles/variables' as *;
+
+.canvas {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.columnsTrack {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-4;
+  padding-bottom: $space-4;
+  overflow-x: auto;
+  scroll-snap-type: none;
+  flex: 1;
+
+  @media (max-width: $bp-mobile-max) {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-left: $space-2;
+    padding-right: $space-2;
+  }
+}

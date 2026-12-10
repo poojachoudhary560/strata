@@ -1,0 +1,39 @@
+@use '../../../styles/variables' as *;
+
+.container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.avatarBtn {
+  position: relative;
+  display: inline-flex;
+  padding: 0;
+  margin-left: -4px;
+  border: none;
+  border-radius: $radius-pill;
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease, z-index 0.15s ease;
+
+  &:first-child {
+    margin-left: 0;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    z-index: 2;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-border-focus;
+    outline-offset: 2px;
+    z-index: 3;
+  }
+}
+
+.selected {
+  z-index: 2;
+  transform: translateY(-2px);
+}

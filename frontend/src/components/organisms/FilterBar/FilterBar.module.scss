@@ -1,0 +1,41 @@
+@use '../../../styles/variables' as *;
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  padding: $space-3 0;
+}
+
+.leftControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $space-3;
+}
+
+.searchWrap {
+  width: 220px;
+
+  @media (max-width: $bp-mobile-max) {
+    width: 100%;
+  }
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background-color: $color-border-default;
+
+  @media (max-width: $bp-mobile-max) {
+    display: none;
+  }
+}
+
+.resultMeta {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-muted;
+}

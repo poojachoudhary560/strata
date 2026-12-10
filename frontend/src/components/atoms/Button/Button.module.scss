@@ -1,0 +1,77 @@
+@use '../../../styles/variables' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-2;
+  border: 1px solid transparent;
+  border-radius: $radius-sm;
+  font-weight: $font-weight-medium;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+  &:focus-visible {
+    outline: 2px solid $color-border-focus;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.sm {
+  height: 28px;
+  padding: 0 $space-2;
+  font-size: $font-size-sm;
+}
+
+.md {
+  height: 32px;
+  padding: 0 $space-3;
+  font-size: $font-size-md;
+}
+
+.primary {
+  background-color: $color-brand-primary;
+  color: $color-text-inverse;
+
+  &:hover:not(:disabled) {
+    background-color: $color-brand-hover;
+  }
+
+  &:active:not(:disabled) {
+    background-color: $color-brand-active;
+  }
+}
+
+.secondary {
+  background-color: $color-neutral-bg;
+  color: $color-text-primary;
+
+  &:hover:not(:disabled) {
+    background-color: $color-bg-subtle;
+  }
+}
+
+.ghost {
+  background-color: transparent;
+  color: $color-text-secondary;
+
+  &:hover:not(:disabled) {
+    background-color: $color-neutral-bg;
+    color: $color-text-primary;
+  }
+}
+
+.danger {
+  background-color: $color-danger-solid;
+  color: $color-text-inverse;
+
+  &:hover:not(:disabled) {
+    background-color: $color-danger-text;
+  }
+}
